@@ -1,0 +1,43 @@
+# evidence-methods-watch
+
+Reading notes on the methods that turn data into credible evidence.
+
+The scope is deliberately wide: **epidemiologic study design, causal inference, statistical methodology, real-world evidence, and the AI/NLP techniques now entering all of them.** These fields are converging faster than any one of them is being read carefully, and the interesting questions increasingly live at the seams — where a method developed in one tradition is asked to carry weight in another.
+
+Each note is written in two layers:
+
+1. **What the paper says** — faithful to the source, following its own structure.
+2. **What it means in practice** — my reading, stated as claims that can be argued with.
+
+The second layer is the point. If the summary is longer than the interpretation, the note has failed.
+
+Notes are written for my own use and made public because the reasoning is more useful visible than filed away. Corrections and disagreement are welcome.
+
+---
+
+## Notes
+
+| Date | Paper | Topic | One-line take |
+|---|---|---|---|
+| 2026-07-14 | LLM-Extracted Covariates for Clinical Causal Inference: Rethinking Integration Strategies | `AI/NLP` `causal-inference` | An LLM-extracted covariate is not a measured variable but a variable measured with error — and the paper's validation defines its own ground truth. |
+
+---
+
+## Topics
+
+`epidemiology` · `causal-inference` · `statistics` · `RWE` · `AI/NLP` · `regulatory`
+
+---
+
+## Conventions
+
+- One note per paper, in `notes/YYYY-MM-DD_slug.md`.
+- Preprints are labelled as such. A preprint is citable; it is not peer-reviewed evidence.
+- Where I could not verify something against the source, the note says so.
+- Interpretations that originate with me are marked as **practitioner observations**, to keep them separable from what the paper actually claims.
+
+---
+
+## Related
+
+**[evidence-regulation-watch](../../evidence-regulation-watch)** — the companion repository, tracking regulatory guidance and its implementation. Methods here; the rules they have to satisfy there.
