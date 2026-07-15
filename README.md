@@ -19,7 +19,8 @@ Notes are written for my own use and made public because the reasoning is more u
 
 | Date | Paper | Topic | One-line take |
 |---|---|---|---|
-| 2026-07-14 | LLM-Extracted Covariates for Clinical Causal Inference: Rethinking Integration Strategies | `AI/NLP` `causal-inference` | An LLM-extracted covariate is not a measured variable but a variable measured with error — and the paper's validation defines its own ground truth. |
+| 2026-07-14 | [LLM-Extracted Covariates for Clinical Causal Inference: Rethinking Integration Strategies](notes/2026-07-14_llm-extracted-covariates.md) | `AI/NLP` `causal-inference` `RWE` | An LLM-derived covariate is a model-generated measurement with an error process, not an ordinary observed variable — and the paper's semi-synthetic validation is conditional on that measurement being correct. |
+| 2026-07-15 | [Beyond the Hazard Ratio: Causal Inference from Time-to-Event Data](notes/2026-07-15_beyond-the-hazard-ratio.md) | `epidemiology` `causal-inference` `RWE` | If the goal is causal, the hazard ratio carries a built-in selection bias; target counterfactual risks instead. The regulatory default of reporting hazard ratios is a real trade-off, not simply inertia. |
 
 ---
 
@@ -40,4 +41,4 @@ Notes are written for my own use and made public because the reasoning is more u
 
 ## Related
 
-**[evidence-regulation-watch](../../evidence-regulation-watch)** — the companion repository, tracking regulatory guidance and its implementation. Methods here; the rules they have to satisfy there.
+**[evidence-regulation-watch](https://github.com/SjunByun/evidence-regulation-watch)** — the companion repository, tracking regulatory guidance and its implementation. Methods here; the rules they have to satisfy there.
