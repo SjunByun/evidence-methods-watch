@@ -21,6 +21,7 @@ Notes are written for my own use and made public because the reasoning is more u
 |---|---|---|---|
 | 2026-07-14 | [LLM-Extracted Covariates for Clinical Causal Inference: Rethinking Integration Strategies](notes/2026-07-14_llm-extracted-covariates.md) | `AI/NLP` `causal-inference` `RWE` | An LLM-derived covariate is a model-generated measurement with an error process, not an ordinary observed variable — and the paper's semi-synthetic validation is conditional on that measurement being correct. |
 | 2026-07-15 | [Beyond the Hazard Ratio: Causal Inference from Time-to-Event Data](notes/2026-07-15_beyond-the-hazard-ratio.md) | `epidemiology` `causal-inference` `RWE` | If the goal is causal, the hazard ratio carries a built-in selection bias; target counterfactual risks instead. The regulatory default for hazard ratios reflects interpretability and convention, not a lighter assumption burden. |
+| 2026-07-16 | [Target Trial Emulation — A Unifying Approach (Invited Commentary)](notes/2026-07-16_tte-unifying-approach-commentary.md) | `epidemiology` `causal-inference` `RWE` `regulatory` | TTE is a discipline (define the question, align time zero), not a new method — so the framework endures. Its suggestion as a gold standard for externally controlled analyses meets data, identification, and institutional obstacles worth keeping in view. |
 
 ---
 
